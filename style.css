@@ -1,0 +1,10 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Trebuchet MS", sans-serif; background: #f3f7f6; color: #14332f; line-height: 1.6; }
+nav { position: sticky; top: 0; background: #14332f; display: flex; flex-wrap: wrap; justify-content: center; }
+nav a { color: white; padding: 10px 12px; text-decoration: none; }
+nav a:hover { background: #2a9d8f; }
+header { text-align: center; padding: 40px 16px; background: #cfe8e3; }
+header img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; border: 5px solid white; }
+h1 { font-size: 2.4em; margin: 10px 0 0; }
+section { max-width: 700px; margin: auto; padding: 24px 16px; border-bottom: 2px solid #cfe8e3; scroll-margin-top: 90px; }
+button { background: #14332f; color: white; border: 0; padding: 10px 20px; border-radius: 20px; cursor: pointer; }
